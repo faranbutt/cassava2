@@ -1,0 +1,57 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+# Data (tracked by DVC)
+
+
+# DVC cache and temp files
+.dvc/cache/
+.dvc/tmp/
+.dvc/plots/
+.dvc/storage/  # Local remote (if used)
+.dvc/config.local
+
+# DVC credentials (NEVER commit!)
+.gdrive/
+.dvc/tmp/
+*.json  # Service account keys
+
+# MLflow
+mlruns/
+mlartifacts/
+*.db
+
+# Outputs
+/outputs/
+/plots/
+/data
+
+
+# Add to existing .gitignore
+
+# DVC-tracked data (large files)
+/data/raw/
+/data/processed/
+
+# DVC cache (local copies)
+.dvc/cache/
+.dvc/tmp/
+.dvc/plots/
+
+# DVC local config (contains secrets)
+.dvc/config.local
+
+# Models (tracked by DVC)
+/models/*
+
+# Outputs (tracked by DVC)
+/outputs/*
+
+# Lightning logs (git-tracked)
+!/lightning_logs/

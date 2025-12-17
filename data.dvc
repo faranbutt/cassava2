@@ -1,0 +1,5 @@
+outs:
+- md5: 3cc7808066f84feea785914a6cf1f38e.dir
+  nfiles: 21418
+  hash: md5
+  path: data

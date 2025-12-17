@@ -1,0 +1,11 @@
+# configs/config.yaml
+defaults:
+  - model: model1
+  - train: train
+  - data: data
+  - _self_
+
+model_name: "model1"
+debug: false
+debug_samples: 1000
+run_full: false

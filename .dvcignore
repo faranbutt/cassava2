@@ -1,0 +1,25 @@
+# Ignore Lightning logs (they're for debugging, can regenerate)
+lightning_logs/
+
+# Ignore temporary files
+*.tmp
+*.log
+.DS_Store
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local environment
+.env
+.venv/
+venv/
+
+# Ignore Hydra outputs (we'll track outputs/ selectively)
+outputs/**/.hydra/

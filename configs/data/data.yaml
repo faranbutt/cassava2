@@ -1,0 +1,10 @@
+# working/Cassava-Disease-Detection/configs/data/data.yaml
+dataroot: "/Users/mac/Desktop/cassava/cassava-leaf-disease-classification"
+output_dir: "/Users/mac/Desktop/cassava/Cassava-Disease-Detection"
+dvc:
+  enabled: true  # Set to false to skip DVC and use local path directly
+  remote: "storage"
+  target: "data"
+  
+  # Local storage fallback (for open source data or CI/CD)
+  local_storage: false  # Set to true to use local DVC remote instead of Google Drive
